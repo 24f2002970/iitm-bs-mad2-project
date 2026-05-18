@@ -1,8 +1,0 @@
-#!/home/aditya29f70/mad2_aditya_git_push/jMRapHKsdD/Hospital_Managment_System_mad2_24F2002970/backend/venv/bin/python3
-# -*- coding: utf-8 -*-
-import re
-import sys
-from jsonschema.cli import main
-if __name__ == '__main__':
-    sys.argv[0] = re.sub(r'(-script\.pyw|\.exe)?$', '', sys.argv[0])
-    sys.exit(main())
